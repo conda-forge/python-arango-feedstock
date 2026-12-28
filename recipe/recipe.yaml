@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: python-arango
-  version: "8.3.8"
+  version: "8.4.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 7d0873102f0fce5d322aef651b13058ac61f56eb34762cdff81f0532e19e01ad
+  sha256: 524c657d2ff3e163651264805fe40c7c8ceb610a100c2243eca0bed0c3d1ff71
 
 build:
   number: 0
