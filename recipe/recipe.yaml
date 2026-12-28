@@ -40,13 +40,14 @@ tests:
       python_version:
         - ${{ python_min }}.*
         - "*"
+  - script: run_test.py
 
 about:
   summary: Python Driver for ArangoDB
   license: MIT
   license_file: LICENSE
-  homepage: https://github.com/ArangoDB-Community/python-arango
-  repository: https://github.com/ArangoDB-Community/python-arango
+  homepage: https://github.com/arangodb/python-arango
+  repository: https://github.com/arangodb/python-arango
   documentation: https://python-driver-for-arangodb.readthedocs.io/
 
 extra:
@@ -54,4 +55,3 @@ extra:
     - xylar
     - carlodri
     - aMahanna
-    - xylar
