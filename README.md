@@ -3,13 +3,13 @@ About python-arango-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/python-arango-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/ArangoDB-Community/python-arango
+Home: https://github.com/arangodb/python-arango
 
 Package license: MIT
 
 Summary: Python Driver for ArangoDB
 
-Development: https://github.com/ArangoDB-Community/python-arango
+Development: https://github.com/arangodb/python-arango
 
 Documentation: https://python-driver-for-arangodb.readthedocs.io/
 
